@@ -1,0 +1,32 @@
+.home-page {
+  max-width: 600px;
+  margin: 4rem auto;
+  text-align: center;
+  padding: 0 1rem;
+}
+
+.home-page h1 {
+  font-size: 2rem;
+  color: #111827;
+  margin-bottom: 0.75rem;
+}
+
+.home-page p {
+  color: #4b5563;
+  margin-bottom: 1.5rem;
+}
+
+.home-page button {
+  background-color: #3b82f6;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.home-page button:hover {
+  background-color: #2563eb;
+}

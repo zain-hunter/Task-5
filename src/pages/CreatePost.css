@@ -1,0 +1,39 @@
+.create-post-page {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.create-post-page h1 {
+  color: #111827;
+  margin-bottom: 0.5rem;
+}
+
+.page-description {
+  color: #4b5563;
+  margin-bottom: 1.5rem;
+}
+
+.success-message {
+  color: #15803d;
+  background-color: #dcfce7;
+  border: 1px solid #86efac;
+  border-radius: 6px;
+  padding: 0.6rem 1rem;
+  margin-bottom: 1rem;
+}
+
+.view-posts-link {
+  margin-top: 1.25rem;
+  background: none;
+  border: none;
+  color: #3b82f6;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+}
+
+.view-posts-link:hover {
+  text-decoration: underline;
+}
